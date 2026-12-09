@@ -3,10 +3,6 @@ import ballerina/file;
 
 const string POLICIES_DIR = "./policies";
 
-public function main() returns error? {
-    check loadPolicies();
-}
-
 // Ingests every markdown policy document in the policies folder into the knowledge base.
 function loadPolicies() returns error? {
     file:MetaData[] entries = check file:readDir(POLICIES_DIR);
