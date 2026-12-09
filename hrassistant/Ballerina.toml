@@ -1,0 +1,10 @@
+[package]
+org = "amilasw"
+name = "hrassistant"
+version = "0.1.0"
+distribution = "2201.14.2"
+title = "HRAssistant"
+
+[build-options]
+sticky = true
+observabilityIncluded = true
